@@ -18,8 +18,15 @@ output, or a tool's description, is controlled by someone other than the user.
 | [**llm-security-semgrep**](https://github.com/parvbajaj10/llm-security-semgrep) | 17 tested Semgrep taint rules for LLM apps and MCP servers: model output into `exec` / shell / SQL / HTML / outbound requests, request data into system prompts, MCP tool arguments into commands and paths. Mapped to CWE and the OWASP LLM Top 10. |
 | [**SubShot**](https://github.com/parvbajaj10/SubShot) | Async attack-surface recon: passive subdomain enumeration, wildcard-aware brute force, HTTP probing, subdomain-takeover detection, screenshots and an XSS-safe HTML report. |
 
-All three are tested in CI, scanned with CodeQL and gitleaks, and pin their GitHub Actions to
+The tools are tested in CI, scanned with CodeQL and gitleaks, and pin their GitHub Actions to
 commit SHAs.
+
+### Threat modeling
+
+[**agentic-ai-threat-model**](https://github.com/parvbajaj10/agentic-ai-threat-model): a worked
+threat model of an AI support agent that reads customer accounts, sends emails and can issue
+refunds. Data flow and trust boundaries, 23 scored threats mapped to MITRE ATLAS and the OWASP LLM
+Top 10, design-level mitigations, a verification plan, and a reusable template.
 
 ### What I work on
 
