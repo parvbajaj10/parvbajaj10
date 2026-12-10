@@ -1,0 +1,51 @@
+## Parv Bajaj
+
+**Product Security Engineer** · Gurugram, India
+
+I secure cloud-native and AI-powered products: threat modeling and architecture reviews,
+security tooling that runs in CI/CD, and production incident response. 5+ years across
+application security, product security and cloud security, in fintech and in consulting, where
+I ran penetration tests and security programmes for client engineering teams.
+
+Right now I spend most of my time on **AI/LLM and MCP security**: what happens when a model's
+output, or a tool's description, is controlled by someone other than the user.
+
+### Open-source security tooling
+
+| Project | What it does |
+|---|---|
+| [**mcp-audit**](https://github.com/parvbajaj10/mcp-audit) | Static scanner for Model Context Protocol setups across 8 AI clients: hard-coded secrets, unpinned servers, over-privileged containers, tool poisoning, tool shadowing and rug pulls (lockfile pinning). SARIF output and a GitHub Action. |
+| [**llm-security-semgrep**](https://github.com/parvbajaj10/llm-security-semgrep) | 17 tested Semgrep taint rules for LLM apps and MCP servers: model output into `exec` / shell / SQL / HTML / outbound requests, request data into system prompts, MCP tool arguments into commands and paths. Mapped to CWE and the OWASP LLM Top 10. |
+| [**SubShot**](https://github.com/parvbajaj10/SubShot) | Async attack-surface recon: passive subdomain enumeration, wildcard-aware brute force, HTTP probing, subdomain-takeover detection, screenshots and an XSS-safe HTML report. |
+
+All three are tested in CI, scanned with CodeQL and gitleaks, and pin their GitHub Actions to
+commit SHAs.
+
+### What I work on
+
+- **Threat modeling and design review**: STRIDE for conventional systems, MAESTRO-style layered
+  models for agentic AI; monoliths, microservices, event-driven and LLM/agent architectures.
+- **Identity**: OAuth, SAML, WebAuthn/passkeys, step-up for money movement, service-to-service
+  identity.
+- **Cloud and platform**: AWS/EKS (IRSA, RBAC, NetworkPolicy, Kyverno), Vault, ArgoCD, Wiz.
+- **Software supply chain**: SAST/SCA gates, secret detection and rotation, registry policy,
+  reachability/KEV/EPSS-based triage.
+- **Offensive testing**: web, API, mobile, thick client, network and Active Directory.
+
+### Research and writing
+
+- [From STRIDE to MAESTRO: why traditional threat modeling falls short for agentic AI](https://medium.com/@parvbajaj2000/from-stride-to-maestro-why-traditional-threat-modeling-falls-short-for-agentic-ai-d7e0b31923e7)
+- [Wizard Gallery CTF: exploiting ImageMagick CVE-2022-44268 for arbitrary file read](https://medium.com/@parvbajaj2000/wizard-gallery-ctf-exploiting-imagemagick-cve-2022-44268-for-arbitrary-file-read-c82a4c71056e)
+- [Exploiting a hidden developer route for cookie-based authentication](https://medium.com/@parvbajaj2000/exploiting-hidden-developer-route-for-cookie-based-authentication-63ffbc00a454)
+- [CVE-2025-56146](https://www.cve.org/CVERecord?id=CVE-2025-56146): reported in the Indian Bank IndSMART Android app ([write-up](https://medium.com/@parvbajaj2000/cve-2025-56146-missing-ssl-certificate-validation-in-indian-bank-indsmart-android-app-9db200ac1c69))
+- Hall of Fame: NCIIPC (four acknowledgements) and hippovideo.io, for responsible disclosure
+- Author, *Cloud Security: The Future of Data Storage*, [Springer book series](https://link.springer.com/book/10.1007/978-981-16-3961-6)
+- Speaker, *Automating Information Security with Python*
+
+### Certifications
+
+CRTP · eWPTX · CCSK · CCZT · CEH
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/parvbajaj) · [Medium](https://medium.com/@parvbajaj2000)
