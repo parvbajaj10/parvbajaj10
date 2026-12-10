@@ -10,17 +10,27 @@ I ran penetration tests and security programmes for client engineering teams.
 Right now I spend most of my time on **AI/LLM and MCP security**: what happens when a model's
 output, or a tool's description, is controlled by someone other than the user.
 
-### Open-source security tooling
+### AI / LLM security tooling
+
+Covering the lifecycle of an AI system, from source code to model artifacts to runtime to the SOC:
+
+| Project | Where it acts | What it does |
+|---|---|---|
+| [**parvsec**](https://github.com/parvbajaj10/parvsec) | agent / all lanes | Multi-lane security agent for Claude Code: source-code review across 10+ languages, authorization-gated blackbox web/API testing, and autonomous CTF solving, on one engine with a swappable per-engagement context pack. 58 vulnerability patterns, a dedup/judge/verify pipeline, 475 tests. |
+| [**llm-security-semgrep**](https://github.com/parvbajaj10/llm-security-semgrep) | static (code) | 17 tested Semgrep taint rules for LLM apps and MCP servers: model output into `exec` / shell / SQL / HTML / SSRF, request data into system prompts, MCP tool arguments into commands and paths. CWE + OWASP LLM Top 10. |
+| [**mcp-audit**](https://github.com/parvbajaj10/mcp-audit) | config (MCP) | Static scanner for Model Context Protocol setups across 8 AI clients: secrets, unpinned servers, over-privileged containers, tool poisoning, shadowing and rug pulls. SARIF + a GitHub Action. |
+| [**ml-model-auditor**](https://github.com/parvbajaj10/ml-model-auditor) | supply chain (model files) | Scans PyTorch / pickle / NumPy / Keras / joblib model files for unsafe deserialization and code execution, by disassembling them without ever loading them. safetensors-aware, SARIF. |
+| [**llm-io-firewall**](https://github.com/parvbajaj10/llm-io-firewall) | runtime (defense) | A runtime policy layer over LLM inputs, outputs and tool calls: secret/PII egress redaction, unsafe-output-rendering guards, and tool-argument / URL allowlists. SDK-agnostic, zero deps. |
+| [**ai-threat-detections**](https://github.com/parvbajaj10/ai-threat-detections) | detection (blue team) | 14 Sigma-style detection rules + a self-testing matcher for AI/LLM/MCP/agent abuse in logs: indirect injection, tool poisoning, tool-call SSRF, output exfiltration, unsafe model loads. ATLAS + OWASP LLM. |
+
+### AppSec / offensive tooling
 
 | Project | What it does |
 |---|---|
-| [**parvsec**](https://github.com/parvbajaj10/parvsec) | Multi-lane security agent for Claude Code: source-code review across 10+ languages, authorization-gated blackbox web/API testing, and autonomous CTF solving, driven by one engine and a swappable per-engagement context pack. 58 vulnerability patterns, a dedup/judge/verify pipeline to cut false positives, and 475 tests. |
-| [**mcp-audit**](https://github.com/parvbajaj10/mcp-audit) | Static scanner for Model Context Protocol setups across 8 AI clients: hard-coded secrets, unpinned servers, over-privileged containers, tool poisoning, tool shadowing and rug pulls (lockfile pinning). SARIF output and a GitHub Action. |
-| [**llm-security-semgrep**](https://github.com/parvbajaj10/llm-security-semgrep) | 17 tested Semgrep taint rules for LLM apps and MCP servers: model output into `exec` / shell / SQL / HTML / outbound requests, request data into system prompts, MCP tool arguments into commands and paths. Mapped to CWE and the OWASP LLM Top 10. |
 | [**SubShot**](https://github.com/parvbajaj10/SubShot) | Async attack-surface recon: passive subdomain enumeration, wildcard-aware brute force, HTTP probing, subdomain-takeover detection, screenshots and an XSS-safe HTML report. |
 
-The tools are tested in CI, scanned with CodeQL and gitleaks, and pin their GitHub Actions to
-commit SHAs.
+Everything is tested in CI, scanned with CodeQL and a secret scanner, and pins its GitHub
+Actions to commit SHAs.
 
 ### Threat modeling
 
