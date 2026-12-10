@@ -14,6 +14,7 @@ output, or a tool's description, is controlled by someone other than the user.
 
 | Project | What it does |
 |---|---|
+| [**parvsec**](https://github.com/parvbajaj10/parvsec) | Multi-lane security agent for Claude Code: source-code review across 10+ languages, authorization-gated blackbox web/API testing, and autonomous CTF solving, driven by one engine and a swappable per-engagement context pack. 58 vulnerability patterns, a dedup/judge/verify pipeline to cut false positives, and 475 tests. |
 | [**mcp-audit**](https://github.com/parvbajaj10/mcp-audit) | Static scanner for Model Context Protocol setups across 8 AI clients: hard-coded secrets, unpinned servers, over-privileged containers, tool poisoning, tool shadowing and rug pulls (lockfile pinning). SARIF output and a GitHub Action. |
 | [**llm-security-semgrep**](https://github.com/parvbajaj10/llm-security-semgrep) | 17 tested Semgrep taint rules for LLM apps and MCP servers: model output into `exec` / shell / SQL / HTML / outbound requests, request data into system prompts, MCP tool arguments into commands and paths. Mapped to CWE and the OWASP LLM Top 10. |
 | [**SubShot**](https://github.com/parvbajaj10/SubShot) | Async attack-surface recon: passive subdomain enumeration, wildcard-aware brute force, HTTP probing, subdomain-takeover detection, screenshots and an XSS-safe HTML report. |
