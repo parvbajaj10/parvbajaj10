@@ -23,11 +23,12 @@ Covering the lifecycle of an AI system, from source code to model artifacts to r
 | [**llm-io-firewall**](https://github.com/parvbajaj10/llm-io-firewall) | runtime (defense) | A runtime policy layer over LLM inputs, outputs and tool calls: secret/PII egress redaction, unsafe-output-rendering guards, and tool-argument / URL allowlists. SDK-agnostic, zero deps. |
 | [**ai-threat-detections**](https://github.com/parvbajaj10/ai-threat-detections) | detection (blue team) | 14 Sigma-style detection rules + a self-testing matcher for AI/LLM/MCP/agent abuse in logs: indirect injection, tool poisoning, tool-call SSRF, output exfiltration, unsafe model loads. ATLAS + OWASP LLM. |
 
-### AppSec / offensive tooling
+### AppSec / offensive
 
 | Project | What it does |
 |---|---|
 | [**SubShot**](https://github.com/parvbajaj10/SubShot) | Async attack-surface recon: passive subdomain enumeration, wildcard-aware brute force, HTTP probing, subdomain-takeover detection, screenshots and an XSS-safe HTML report. |
+| [**Terminal of Truth**](https://r00tp4rv.github.io) ([source](https://github.com/r00tp4rv/r00tp4rv.github.io)) | A live source-based web CTF I built: an obfuscated core with layered decoys (fake flags, red-herring config and `robots` files) and one real flag to recover by reading the source. Try it. |
 
 Everything is tested in CI, scanned with CodeQL and a secret scanner, and pins its GitHub
 Actions to commit SHAs.
